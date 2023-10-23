@@ -6,6 +6,7 @@
 * Spielername
 * Ressourcen (Geld, Saatgut, Werkzeuge)
 * Umweltverschmutzungsgrad
+
 **Beziehungen**:
 * Besitzt Farm
 * Kauft/Versendet Ressourcen
@@ -16,6 +17,7 @@
 * Farmname
 * Felder (Liste von Feldobjekten)
 * Tiere (Liste von Tierobjekten)
+
 **Beziehungen**:
 * Gehört Spieler
 * Produziert Nahrungsmittel
@@ -36,6 +38,7 @@
 * Tierart (z.B., Kühe, Hühner)
 * Gesundheitszustand
 * Produktion (z.B., Milch, Eier)
+
 **Beziehungen**:
 * Gehört Farm
 
@@ -55,6 +58,7 @@
 * Klimawandel-Effekt (z.B., Dürre, Starkregen)
 * CO2-Emissionen
 * Umweltverschmutzung
+
 **Beziehungen**:
 * Beeinflusst Felder, Tiere und Pflanzen
 * Große Unternehmen:
