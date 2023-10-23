@@ -4,40 +4,68 @@
 
 <th/>
 <tr>
-  <td>30.10.202</td>
+  <td>30.10.2023</td>
   <td>Open Space & späteste Abgabe des Exposés (im Repository) sowie Festlegung der abzugebenden Artefakte/ Themen für Audit 1</td>
 </tr>
 <tr>
-  <td>30.10.202</td>
-  <td>Open Space & späteste Abgabe des Exposés (im Repository) sowie Festlegung der abzugebenden Artefakte/ Themen für Audit 1</td>
+  <td>06.11.2023</td>
+  <td>Open Space & Frist für Teamwahl über das ILU</td>
 </tr>
 <tr>
-  <td>30.10.202</td>
-  <td>Open Space & späteste Abgabe des Exposés (im Repository) sowie Festlegung der abzugebenden Artefakte/ Themen für Audit 1</td>
+  <td>13.11.2023</td>
+  <td>**1. Audit** (nicht bewertet)</td>
 </tr>
 <tr>
-  <td>30.10.202</td>
-  <td>Open Space & späteste Abgabe des Exposés (im Repository) sowie Festlegung der abzugebenden Artefakte/ Themen für Audit 1</td>
+  <td>20.11.2023</td>
+  <td>Open Space & Frist für Anmeldung im PSSO</td>
 </tr>
 <tr>
-  <td>30.10.202</td>
-  <td>Open Space & späteste Abgabe des Exposés (im Repository) sowie Festlegung der abzugebenden Artefakte/ Themen für Audit 1</td>
+  <td>27.11.2023</td>
+  <td></td>
 </tr>
-30.10.2023 Open Space & späteste Abgabe des Exposés (im Repository) sowie Festlegung der abzugebenden Artefakte/ Themen für Audit 1
-06.11.2023 Open Space & Frist für Teamwahl über das ILU
-13.11.2023 1. Audit (nicht bewertet)
-20.11.2023 Open Space & Frist für Anmeldung im PSSO
-27.11.2023 kein Open Space (Projektwoche)
-04.12.2023 Open Space
-11.12.2023 2. Audit (nicht bewertet)
-18.12.2023 Open Space
-08.01.2024 Open Space
-15.01.2024 Open Space
-22.01.2024 3. Audit & Posterslam
-29.01.2024 Open Space (Projektwoche)
-05.02.2024 Open Space (Prüfungswoche)
-12.02.2024 Open Space
-19.02.2024 Open Space
-26.02.2024 4. Audit & Abgabe Poster
+<tr>
+  <td>04.12.2023</td>
+  <td>Open Space</td>
+</tr>
+<tr>
+  <td>11.12.2023</td>
+  <td>**2. Audit** (nicht bewertet)</td>
+</tr>
+<tr>
+  <td>18.12.2023</td>
+  <td>Open Space</td>
+</tr>
+<tr>
+  <td>08.01.2024</td>
+  <td>Open Space</td>
+</tr>
+<tr>
+  <td>15.01.2024</td>
+  <td>Open Space</td>
+</tr>
+<tr>
+  <td>22.01.2024</td>
+  <td>**3. Audit** & Posterslam</td>
+</tr>
+<tr>
+  <td>29.01.2024</td>
+  <td>Open Space (Projektwoche)</td>
+</tr>
+<tr>
+  <td>05.02.2024</td>
+  <td>Open Space (Prüfungswoche)</td>
+</tr>
+<tr>
+  <td>12.02.2024</td>
+  <td>Open Space</td>
+</tr>
+<tr>
+  <td>19.02.2024 </td>
+  <td>Open Space</td>
+</tr>
+<tr>
+  <td>26.02.2024 </td>
+  <td>**4. Audit** & Abgabe Poster</td>
+</tr>
 
 </table>
