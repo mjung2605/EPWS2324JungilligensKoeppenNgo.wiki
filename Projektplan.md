@@ -13,7 +13,7 @@
 </tr>
 <tr>
   <td>13.11.2023</td>
-  <td>**1. Audit** (nicht bewertet)</td>
+  <td><b>1. Audit</b> (nicht bewertet)</td>
 </tr>
 <tr>
   <td>20.11.2023</td>
@@ -29,7 +29,7 @@
 </tr>
 <tr>
   <td>11.12.2023</td>
-  <td>**2. Audit** (nicht bewertet)</td>
+  <td><b>2. Audit</b> (nicht bewertet)</td>
 </tr>
 <tr>
   <td>18.12.2023</td>
@@ -45,7 +45,7 @@
 </tr>
 <tr>
   <td>22.01.2024</td>
-  <td>**3. Audit** & Posterslam</td>
+  <td><b>3. Audit</b> & Posterslam</td>
 </tr>
 <tr>
   <td>29.01.2024</td>
@@ -65,7 +65,7 @@
 </tr>
 <tr>
   <td>26.02.2024 </td>
-  <td>**4. Audit** & Abgabe Poster</td>
+  <td><b>4. Audit</b> & Abgabe Poster</td>
 </tr>
 
 </table>
