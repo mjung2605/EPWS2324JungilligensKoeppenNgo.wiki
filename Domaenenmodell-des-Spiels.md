@@ -1,5 +1,3 @@
-# Domänenmodell
-
 ## Spieler:
 
 **Attribute**:
