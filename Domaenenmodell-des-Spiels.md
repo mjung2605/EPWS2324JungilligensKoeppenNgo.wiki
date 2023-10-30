@@ -1,52 +1,52 @@
 ## Spieler:
 
-**Attribute**:
+**Attribute**
 * Spielername
 * Ressourcen (Geld, Saatgut, Werkzeuge)
 * Umweltverschmutzungsgrad
 
-**Beziehungen**:
+**Beziehungen**
 * Besitzt Farm
 * Kauft/Versendet Ressourcen
 
 ## Farm:
 
-**Attribute**:
+**Attribute**
 * Farmname
 * Felder (Liste von Feldobjekten)
 * Tiere (Liste von Tierobjekten)
 
-**Beziehungen**:
+**Beziehungen**
 * Gehört Spieler
 * Produziert Nahrungsmittel
 
 ## Feld
 
-**Attribute**:
+**Attribute**
 * Bodenqualität
 * Bepflanzte Pflanzenart
 * Ernteertrag
-**Beziehungen**:
+**Beziehungen**
 * Gehört Farm
 
 
 ## Tier:
 
-**Attribute**:
+**Attribute**
 * Tierart (z.B., Kühe, Hühner)
 * Gesundheitszustand
 * Produktion (z.B., Milch, Eier)
 
-**Beziehungen**:
+**Beziehungen**
 * Gehört Farm
 
 ## Pflanze:
 
-**Attribute**:
+**Attribute**
 * Pflanzenart (z.B., Weizen, Mais)
 * Wachstumsstadium
 * Ernteertrag
-**Beziehungen**:
+**Beziehungen**
 * Gehört Feld
 
 
