@@ -1,11 +1,11 @@
-## Unity:
+## Unity
 
 * Benutzerfreundlichkeit: Unity ist bekannt für seine Benutzerfreundlichkeit und einfache Handhabung. Es ist eine großartige Wahl für Anfänger und kleine Teams.
 * Plattformübergreifende Unterstützung: Unity ermöglicht die Entwicklung von Spielen für eine Vielzahl von Plattformen, einschließlich PC, Konsolen, mobile Geräte und Webbrowser.
 * Größere Community: Aufgrund seiner Popularität gibt es eine große Unity-Community, die eine Fülle von Ressourcen, Tutorials und Support bietet.
 * 2D-Spiele: Wenn dein Spiel hauptsächlich in 2D entwickelt wird, ist Unity eine ausgezeichnete Wahl mit starken 2D-Entwicklungstools.
 
-## Unreal Engine:
+## Unreal Engine
 
 * Grafikqualität: Unreal Engine ist bekannt für seine beeindruckende Grafikqualität und Rendering-Fähigkeiten. Wenn Grafik ein entscheidender Faktor für dein Spiel ist, könnte Unreal die bessere Wahl sein.
 * Leistungsstärke: Unreal Engine ist sehr leistungsstark und eignet sich gut für die Entwicklung von grafisch anspruchsvollen Spielen mit komplexen 3D-Modellen und Effekten.
