@@ -9,7 +9,7 @@
 * Besitzt Farm
 * Kauft/Versendet Ressourcen
 
-## Farm:
+## Farm
 
 **Attribute**
 * Farmname
