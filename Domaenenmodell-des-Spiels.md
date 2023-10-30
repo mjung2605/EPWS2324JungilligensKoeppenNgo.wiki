@@ -1,4 +1,4 @@
-## Spieler:
+## Spieler
 
 **Attribute**
 * Spielername
@@ -30,7 +30,7 @@
 * Gehört Farm
 
 
-## Tier:
+## Tier
 
 **Attribute**
 * Tierart (z.B., Kühe, Hühner)
@@ -40,7 +40,7 @@
 **Beziehungen**
 * Gehört Farm
 
-## Pflanze:
+## Pflanze
 
 **Attribute**
 * Pflanzenart (z.B., Weizen, Mais)
@@ -50,22 +50,22 @@
 * Gehört Feld
 
 
-## Umweltauswirkungen:
+## Umweltauswirkungen
 
-**Attribute**:
+**Attribute**
 * Klimawandel-Effekt (z.B., Dürre, Starkregen)
 * CO2-Emissionen
 * Umweltverschmutzung
 
-**Beziehungen**:
+**Beziehungen**
 * Beeinflusst Felder, Tiere und Pflanzen
 * Große Unternehmen:
 
-**Attribute**:
+**Attribute**
 * Unternehmensname
 * Profitorientierung
 * Umweltauswirkungen
 
-**Beziehungen**:
+**Beziehungen**
 * Kauft Farmen auf
 * Beeinflusst Umweltverschmutzung
