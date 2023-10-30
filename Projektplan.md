@@ -2,21 +2,21 @@ Agenda
 
 ### 1. Projektdefinition und -planung:
 
-Zielsetzung: Entwicklung eines Farming-Simulators, der die Auswirkungen der Klimaerwärmung und des Kapitalismus auf lokale Landwirte darstellt und gleichzeitig moralische Dilemmas hervorhebt.
-Ressourcenplanung: Festlegung des Teams, der benötigten Technologien (Unity/Unreal Engine), und Budgetplanung.
-Zeitplan: Festlegung von Meilensteinen und Zeitrahmen für die Entwicklung.
+* **Zielsetzung**: Entwicklung eines Farming-Simulators, der die Auswirkungen der Klimaerwärmung und des Kapitalismus auf lokale Landwirte darstellt und gleichzeitig moralische Dilemmas hervorhebt.
+* **Ressourcenplanung**: Festlegung des Teams, der benötigten Technologien (Unity/Unreal Engine), und Budgetplanung.
+* **Zeitplan**: Festlegung von Meilensteinen und Zeitrahmen für die Entwicklung.
 
 ### 2. Konzeptentwicklung:
 
-Storytelling: Ausarbeitung einer packenden Hintergrundgeschichte, die die Herausforderungen der Landwirte und die Rolle großer Unternehmen verdeutlicht.
-Spielmechaniken: Festlegung der Spielmechaniken, Entscheidungspunkte und moralischen Dilemmas, die den Spieler herausfordern sollen.
-Grafik und Design: Entwicklung des 2.5D Pixel-Art Stils, Charakterdesign und Level-Layouts.
+* **Storytelling**: Ausarbeitung einer packenden Hintergrundgeschichte, die die Herausforderungen der Landwirte und die Rolle großer Unternehmen verdeutlicht.
+* **Spielmechaniken**: Festlegung der Spielmechaniken, Entscheidungspunkte und moralischen Dilemmas, die den Spieler herausfordern sollen.**
+* **Grafik und Design**: Entwicklung des 2.5D Pixel-Art Stils, Charakterdesign und Level-Layouts.
 
 ### 3. Entwicklung:
 
-Programmierung: Implementierung der Spiellogik, Entscheidungsbäume und Interaktionselemente mithilfe von Unity/Unreal Engine.
-Grafik und Sound: Erstellung von Grafiken, Animationen und Soundeffekten im Pixel-Art-Stil, um eine immersive Spielerfahrung zu schaffen.
-Testing: Kontinuierliches Testen des Spiels, Identifizierung und Behebung von Fehlern.
+* **Programmierung**: Implementierung der Spiellogik, Entscheidungsbäume und Interaktionselemente mithilfe von Unity/Unreal Engine.
+* **Grafik und Sound**: Erstellung von Grafiken, Animationen und Soundeffekten im Pixel-Art-Stil, um eine immersive Spielerfahrung zu schaffen.
+* **Testing**: Kontinuierliches Testen des Spiels, Identifizierung und Behebung von Fehlern.
 
 
 ### Zeitplan
