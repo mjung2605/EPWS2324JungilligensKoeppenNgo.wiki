@@ -1,8 +1,9 @@
-**Unrealistische Erwartungen**: Ein häufiges Risiko ist, dass Entwickler unrealistische Erwartungen haben. Das Erstellen eines vollständigen Spiels ist oft zeitaufwändig und erfordert eine Menge Arbeit. Es ist wichtig, realistische Ziele zu setzen und Geduld zu haben.
+**Unrealistische Erwartungen**:
+Das Erstellen eines vollständigen Spiels ist oft zeitaufwändig und erfordert eine Menge Arbeit.
 
-**Mangelnde Erfahrung**: Da wir neu in der Spieleentwicklung in Unity sind, kann Mangelnde Erfahrung ein Problem werden und der Anfang erstmal schwer und eventuell frustrierend. Allerdings gibt es viele Tutorials, hilfen von Unity und noch andere Wege um eine Lösung zu finden.
+**Mangelnde Erfahrung**: Da wir neu in der Spieleentwicklung in Unity sind, kann Mangelnde Erfahrung ein Problem werden und der Anfang kann erstmal schwer und eventuell frustrierend sein. Allerdings gibt es reichlich Tutorials, und verschiedene Quellen, die den Lernprozess erleichtern.
 
-**Zeit- und Ressourcenmanagement**: Spieleentwicklung kann viel Zeit in Anspruch nehmen, und es kann schwierig sein, die richtige Balance zwischen was wirklich von unseren Projekt gefordert ist und was wir allgemein noch gerne hinzufügen wollen. Daher sollten wir uns früh klarmachen was genau wir alles schaffen wollen.
+**Zeit- und Ressourcenmanagement**: Die Spieleentwicklung kann viel Zeit in Anspruch nehmen, und es kann schwierig sein, die richtige Balance zwischen was wirklich von unseren Projekt gefordert ist und was wir allgemein noch gerne hinzufügen wollen. Daher sollten wir uns früh klarmachen was genau wir alles schaffen wollen.
 
 **Technische Herausforderungen**: Unity ist eine leistungsstarke Engine, aber sie kann auch technische Herausforderungen mit sich bringen. Probleme mit Performance, Bugs oder Kompatibilität können auftreten und die Entwicklung verzögern. 
 
