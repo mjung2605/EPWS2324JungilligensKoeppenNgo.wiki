@@ -1,7 +1,7 @@
 ## Unity
 
 * **Benutzerfreundlichkeit**: Unity ist bekannt für seine Benutzerfreundlichkeit und einfache Handhabung. Es ist eine großartige Wahl für Anfänger und kleine Teams.
-* **Plattformübergreifende Unterstützung** : Unity ermöglicht die Entwicklung von Spielen für eine Vielzahl von Plattformen, einschließlich PC, Konsolen, mobile Geräte und Webbrowser.
+* **Plattformübergreifende Unterstützung**: Unity ermöglicht die Entwicklung von Spielen für eine Vielzahl von Plattformen, einschließlich PC, Konsolen, mobile Geräte und Webbrowser.
 * **Größere Community**: Aufgrund seiner Popularität gibt es eine große Unity-Community, die eine Fülle von Ressourcen, Tutorials und Support bietet.
 * **2D-Spiele**: Wenn dein Spiel hauptsächlich in 2D entwickelt wird, ist Unity eine ausgezeichnete Wahl mit starken 2D-Entwicklungstools.
 
