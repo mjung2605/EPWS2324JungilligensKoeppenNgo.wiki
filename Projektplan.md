@@ -1,3 +1,69 @@
+## Projektplan
+
+<table>
+  <tr>
+    <th>Phase</th>
+    <th>Aufgabe</th>
+    <th>Deadline</th>
+  </tr>
+  <tr>
+    <td rowspan="4">Projektdefinition und -planung</td>
+    <td>Zielsetzung festlegen</td>
+    <td>27.11.</td>
+  </tr>
+  <tr>
+    <td>Domänenanalyse</td>
+    <td>27.11.</td>
+  </tr>
+  <tr>
+    <td>Exposé verfassen</td>
+    <td>27.11.</td>
+  </tr>
+  <tr>
+    <td>Einarbeitung in Game Engine</td>
+    <td>27.11.</td>
+  </tr>
+  <!-- Weitere Aufgaben für diese Phase können hier eingefügt werden -->
+  <tr>
+    <td rowspan="2">Konzeptentwicklung</td>
+    <td>Storytelling</td>
+    <td>04.12.</td>
+  </tr>
+  <tr>
+    <td>Proof of Concept</td>
+    <td>04.12.</td>
+  </tr>
+  <!-- Weitere Aufgaben für diese Phase können hier eingefügt werden -->
+  <tr>
+    <td rowspan="2">Konkrete Entwicklung</td>
+    <td>Implementierung Spiellogik</td>
+    <td>08.01.</td>
+  </tr>
+  <tr>
+    <td>Rapid Prototype</td>
+    <td>15.01.</td>
+  </tr>
+  <!-- Weitere Aufgaben für diese Phase können hier eingefügt werden -->
+  <tr>
+    <td rowspan="4">Postererstellung und Abgabe</td>
+    <td>Themen für Poster abgrenzen</td>
+    <td>26.02.</td>
+  </tr>
+  <tr>
+    <td>Poster erstellen</td>
+    <td>26.02.</td>
+  </tr>
+  <tr>
+    <td>Abschlusspräsentation</td>
+    <td>26.02.</td>
+  </tr>
+  <tr>
+    <td>Abgabetermin</td>
+    <td>26.02.</td>
+  </tr>
+</table>
+
+
 ### Zeitplan
 
 <table>
