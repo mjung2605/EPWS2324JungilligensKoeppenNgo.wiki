@@ -59,7 +59,9 @@
 
 **Beziehungen**
 * Beeinflusst Felder, Tiere und Pflanzen
-* Große Unternehmen:
+
+
+## Große Unternehmen
 
 **Attribute**
 * Unternehmensname
