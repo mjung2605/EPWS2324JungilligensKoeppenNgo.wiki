@@ -4,7 +4,6 @@
 <th>
   <td>Seminar</td>
   <td>Meilensteine</td>
-  <td></td>
 <th/>
 <tr>
   <td>30.10.2023</td>
