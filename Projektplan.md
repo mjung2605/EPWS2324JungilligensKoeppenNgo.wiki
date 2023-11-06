@@ -2,7 +2,6 @@
 
 <table>
 <th>
-  <td>Datum</td>
   <td>Seminar</td>
   <td>Meilensteine</td>
 <th/>
