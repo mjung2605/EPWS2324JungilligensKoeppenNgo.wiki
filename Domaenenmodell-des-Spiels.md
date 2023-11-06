@@ -1,4 +1,4 @@
-## Spieler
+## Kleinbauer (Spieler)
 
 **Attribute**
 * Spielername
