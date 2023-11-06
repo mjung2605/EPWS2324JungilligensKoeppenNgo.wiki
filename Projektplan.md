@@ -3,7 +3,8 @@
 <table>
 <th>
   <td>Datum</td>
-  <td></td>
+  <td>Seminar</td>
+  <td>Meilensteine</td>
 <th/>
 <tr>
   <td>30.10.2023</td>
