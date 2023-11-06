@@ -1,10 +1,11 @@
 ### Zeitplan
 
 <table>
-<th>
-  <td>Seminar</td>
-  <td>Meilensteine</td>
-</th>
+<tr>
+  <th>Datum</th>
+  <th>Seminar</th>
+  <th>Meilensteine</th>
+</tr>
 <tr>
   <td>30.10.2023</td>
   <td>Open Space & späteste Abgabe des Exposés (im Repository) sowie Festlegung der abzugebenden Artefakte/ Themen für Audit 1</td>
@@ -13,7 +14,7 @@
 <tr>
   <td>06.11.2023</td>
   <td>Open Space & Frist für Teamwahl über das ILU</td>
-  <td></td>
+  <td>Erstellung Artefakte für Audit 1</td>
 </tr>
 <tr>
   <td>13.11.2023</td>
