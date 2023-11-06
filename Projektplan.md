@@ -4,7 +4,7 @@
 <th>
   <td>Seminar</td>
   <td>Meilensteine</td>
-<th/>
+</th>
 <tr>
   <td>30.10.2023</td>
   <td>Open Space & späteste Abgabe des Exposés (im Repository) sowie Festlegung der abzugebenden Artefakte/ Themen für Audit 1</td>
