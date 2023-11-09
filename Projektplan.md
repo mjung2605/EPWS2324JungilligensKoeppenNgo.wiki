@@ -73,29 +73,34 @@
   <th>Meilensteine</th>
 </tr>
 <tr>
+  <td>23.10.2023</td>
+  <td>Open Space</td>
+  <td>Zielsetzung festlegen, Exposé verfassen</td>
+</tr>
+<tr>
   <td>30.10.2023</td>
   <td>Open Space & späteste Abgabe des Exposés (im Repository) sowie Festlegung der abzugebenden Artefakte/ Themen für Audit 1</td>
-  <td></td>
+  <td>Artefakte für Audit 1 festlegen, </td>
 </tr>
 <tr>
   <td>06.11.2023</td>
   <td>Open Space & Frist für Teamwahl über das ILU</td>
-  <td>Erstellung Artefakte für Audit 1</td>
+  <td>Domänenanalyse</td>
 </tr>
 <tr>
   <td>13.11.2023</td>
   <td><b>1. Audit</b> (nicht bewertet)</td>
-  <td></td>
+  <td>Einarbeitung Game Engine</td>
 </tr>
 <tr>
   <td>20.11.2023</td>
   <td>Open Space & Frist für Anmeldung im PSSO</td>
-  <td></td>
+  <td>Storytelling-Konzept, Spielkonzept definieren</td>
 </tr>
 <tr>
   <td>27.11.2023</td>
   <td></td>
-  <td></td>
+  <td>Weitere Einarbeitung Game Engine</td>
 </tr>
 <tr>
   <td>04.12.2023</td>
@@ -120,7 +125,7 @@
 <tr>
   <td>15.01.2024</td>
   <td>Open Space</td>
-  <td></td>
+  <td>Rapid Prototype ist Fertig und Poster Entwurf erstellen</td>
 </tr>
 <tr>
   <td>22.01.2024</td>
