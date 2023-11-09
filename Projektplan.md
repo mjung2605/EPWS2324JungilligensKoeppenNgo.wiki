@@ -3,8 +3,8 @@
 <table>
 <tr>
   <th>Datum</th>
-  <th style="width: 25%;">Termine & Deadlines</th>
-  <th style="width: 25%;">Aufgaben</th>
+  <th>Termine & Deadlines</th>
+  <th>Aufgaben</th>
 </tr>
 <tr>
   <td>23.10.2023</td>
