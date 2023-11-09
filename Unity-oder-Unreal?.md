@@ -21,12 +21,12 @@
     <th>Unreal Engine</th>
   </tr>
   <tr>
-    <td>Benutzerfreundlichkeit</td>
+    <td><b>Benutzerfreundlichkeit</b></td>
     <td><b>Pro</b>: Einfacher Einstieg und einfache Handhabung für Anfänger.</td>
     <td><b>Kontra</b>: Kann steilere Lernkurve für Anfänger haben, da es leistungsstärker ist.</td>
   </tr>
   <tr>
-    <td>Plattformübergreifende Unterstützung</td>
+    <td><b>Plattformübergreifende Unterstützung</b></td>
     <td><b>Pro</b>: Unterstützt eine Vielzahl von Plattformen, einschließlich PC, Konsolen, mobile Geräte und Webbrowser.</td>
     <td><b>Pro</b>: Auch vielseitig und unterstützt verschiedene Plattformen.</td>
   </tr>
