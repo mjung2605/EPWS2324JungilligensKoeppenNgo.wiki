@@ -56,7 +56,7 @@
     <td><b>Kontra</b>: Größere Lizenzgebühren für kommerzielle Projekte.</td>
   </tr>
   <tr>
-    <td>Flexibilität und Anpassbarkeit</td>
+    <td><b>Flexibilität und Anpassbarkeit</b></td>
     <td><b>Pro</b>: Sehr anpassbar, ermöglicht eine große Flexibilität in der Entwicklung.</td>
     <td><b>Pro</b>: Auch anpassbar, aber kann komplexer sein, was erfahrene Entwickler anspricht.</td>
   </tr>
