@@ -12,7 +12,7 @@ Grafik und Sound: Grundlegende Grafiken und Tonsimulationen, um die Spielwelt le
 
 Spielwelt des PoC: Die Spielwelt umfasst eine kleine, begrenzte Umgebung, die den Bauernhof des Spielers darstellt. Sie enthält Felder für den Anbau von Pflanzen, Gebäude, einen Wetterzyklus und Tiere.
 
-PoC-Architektur: Die Architektur des PoCs ist einfach und umfasst die folgenden Hauptkomponenten:
+PoC-Architektur:
 
 Spiel-Logik: Dies ist das Herzstück des Spiels, das für das Farm-Management, die Umweltauswirkungen und die Wirtschaftssimulation verantwortlich ist.
 
