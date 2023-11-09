@@ -110,17 +110,17 @@
 <tr>
   <td>11.12.2023</td>
   <td><b>2. Audit</b> (nicht bewertet)</td>
-  <td></td>
+  <td>Entwicklung</td>
 </tr>
 <tr>
   <td>18.12.2023</td>
   <td>Open Space</td>
-  <td></td>
+  <td>Entwicklung</td>
 </tr>
 <tr>
   <td>08.01.2024</td>
   <td>Open Space</td>
-  <td></td>
+  <td>Entwicklung</td>
 </tr>
 <tr>
   <td>15.01.2024</td>
@@ -130,7 +130,7 @@
 <tr>
   <td>22.01.2024</td>
   <td><b>3. Audit</b> & Posterslam</td>
-  <td></td>
+  <td>Poster überarbeiten</td>
 </tr>
 <tr>
   <td>29.01.2024</td>
@@ -145,12 +145,12 @@
 <tr>
   <td>12.02.2024</td>
   <td>Open Space</td>
-  <td></td>
+  <td>P</td>
 </tr>
 <tr>
   <td>19.02.2024 </td>
   <td>Open Space</td>
-  <td></td>
+  <td>Poster Finalisieren</td>
 </tr>
 <tr>
   <td>26.02.2024 </td>
