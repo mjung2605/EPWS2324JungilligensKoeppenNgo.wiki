@@ -3,7 +3,7 @@
 <table>
 <tr>
   <th>Datum</th>
-  <th>Seminar</th>
+  <th>Termine & Deadlines</th>
   <th>Aufgaben</th>
 </tr>
 <tr>
