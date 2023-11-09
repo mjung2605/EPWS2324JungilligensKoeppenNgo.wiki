@@ -77,14 +77,14 @@
 <tr>
   <td>30.10.2023</td>
   <td>Open Space & späteste Abgabe des Exposés (im Repository) sowie Festlegung der abzugebenden Artefakte/ Themen für Audit 1</td>
-  <td>Artefakte für Audit 1 festlegen</td>
+  <td>Projektplan ausarbeiten</td>
 </tr>
 <tr>
   <td>06.11.2023</td>
   <td>Open Space & Frist für Teamwahl über das ILU</td>
   <td>
-   <li>Domänenanalyse</li>
-   <li>Artefakte für Audit 2 festlegen</li></td>
+Domänenanalyse
+</td>
 </tr>
 <tr>
   <td>13.11.2023</td>
