@@ -27,7 +27,7 @@
   </tr>
   <tr>
     <td>Plattformübergreifende Unterstützung</td>
-    <td><b>Pro</b>: Unterstützt eine Vielzahl von Plattformen, einschließlich PC, Konsolen, mobile Geräte und Webbrowser.</td>**
+    <td><b>Pro</b>: Unterstützt eine Vielzahl von Plattformen, einschließlich PC, Konsolen, mobile Geräte und Webbrowser.</td>
     <td><b>Pro</b>: Auch vielseitig und unterstützt verschiedene Plattformen.</td>
   </tr>
   <tr>
