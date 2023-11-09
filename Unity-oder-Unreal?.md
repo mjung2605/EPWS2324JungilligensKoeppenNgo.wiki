@@ -36,12 +36,12 @@
     <td><b>Pro</b>: Bietet beeindruckende Grafik und fotorealistische Rendering-Möglichkeiten.</td>
   </tr>
   <tr>
-    <td>Leistungsfähigkeit</td>
+    <td><b>Leistungsfähigkeit</b></td>
     <td><b>Pro</b>: Leichtgewichtiger und schneller für kleinere Projekte.</td>
-    <td><b>Pro<b>: Sehr leistungsstark, ideal für große und grafisch anspruchsvolle Spiele.</td>
+    <td><b>Pro</b>: Sehr leistungsstark, ideal für große und grafisch anspruchsvolle Spiele.</td>
   </tr>
   <tr>
-    <td>VR/AR-Unterstützung</td>
+    <td><b>VR/AR-Unterstützung</b>/td>
     <td><b>Pro</b>: Unterstützt VR/AR, aber mit begrenzteren Tools im Vergleich zu Unreal Engine.</td>
     <td><b>Pro</b>: Spezialisierte Tools und umfassende Unterstützung für VR/AR-Anwendungen.</td>
   </tr>
