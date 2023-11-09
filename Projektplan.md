@@ -4,7 +4,7 @@
 <tr>
   <th>Datum</th>
   <th>Seminar</th>
-  <th>Meilensteine</th>
+  <th>Aufgaben</th>
 </tr>
 <tr>
   <td>23.10.2023</td>
@@ -52,7 +52,7 @@ Domänenanalyse
 <tr>
   <td>18.12.2023</td>
   <td>Open Space</td>
-  <td>Entwicklung</td>
+  <td>Entwicklung Prototyp</td>
 </tr>
 <tr>
   <td>08.01.2024</td>
