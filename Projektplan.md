@@ -23,7 +23,6 @@
     <td>Einarbeitung in Game Engine</td>
     <td>27.11.</td>
   </tr>
-  <!-- Weitere Aufgaben für diese Phase können hier eingefügt werden -->
   <tr>
     <td rowspan="2">Konzeptentwicklung</td>
     <td>Storytelling</td>
@@ -32,8 +31,7 @@
   <tr>
     <td>Proof of Concept</td>
     <td>04.12.</td>
-  </tr>
-  <!-- Weitere Aufgaben für diese Phase können hier eingefügt werden -->
+  </tr>>
   <tr>
     <td rowspan="2">Konkrete Entwicklung</td>
     <td>Implementierung Spiellogik</td>
@@ -43,7 +41,6 @@
     <td>Rapid Prototype</td>
     <td>15.01.</td>
   </tr>
-  <!-- Weitere Aufgaben für diese Phase können hier eingefügt werden -->
   <tr>
     <td rowspan="4">Postererstellung und Abgabe</td>
     <td>Themen für Poster abgrenzen</td>
@@ -80,12 +77,14 @@
 <tr>
   <td>30.10.2023</td>
   <td>Open Space & späteste Abgabe des Exposés (im Repository) sowie Festlegung der abzugebenden Artefakte/ Themen für Audit 1</td>
-  <td>Artefakte für Audit 1 festlegen, </td>
+  <td>Artefakte für Audit 1 festlegen</td>
 </tr>
 <tr>
   <td>06.11.2023</td>
   <td>Open Space & Frist für Teamwahl über das ILU</td>
-  <td>Domänenanalyse</td>
+  <td>
+   <li>Domänenanalyse</li>
+   <li>Artefakte für Audit 2 festlegen</li></td>
 </tr>
 <tr>
   <td>13.11.2023</td>
@@ -95,7 +94,7 @@
 <tr>
   <td>20.11.2023</td>
   <td>Open Space & Frist für Anmeldung im PSSO</td>
-  <td>Storytelling-Konzept, Spielkonzept definieren</td>
+  <td>Storytelling-Konzept, Spielkonzept </td>
 </tr>
 <tr>
   <td>27.11.2023</td>
@@ -105,12 +104,13 @@
 <tr>
   <td>04.12.2023</td>
   <td>Open Space</td>
-  <td></td>
+  <td><ul><li>Weitere Einarbeitung Game Engine</li>
+<li>Iteration Projektrisiken</li></ul></td>
 </tr>
 <tr>
   <td>11.12.2023</td>
   <td><b>2. Audit</b> (nicht bewertet)</td>
-  <td>Entwicklung</td>
+  <td>Ende der Einarbeitung in Game Engine</td>
 </tr>
 <tr>
   <td>18.12.2023</td>
@@ -120,12 +120,15 @@
 <tr>
   <td>08.01.2024</td>
   <td>Open Space</td>
-  <td>Entwicklung</td>
+  <td>Entwicklung Prototyp</td>
 </tr>
 <tr>
   <td>15.01.2024</td>
   <td>Open Space</td>
-  <td>Rapid Prototype ist Fertig und Poster Entwurf erstellen</td>
+  <td><ul><li>Fertigstellung des Rapid Prototypes</li>
+<li>Erstellung Posterentwurf</li>
+</ul>
+</td>
 </tr>
 <tr>
   <td>22.01.2024</td>
@@ -135,22 +138,22 @@
 <tr>
   <td>29.01.2024</td>
   <td>Open Space (Projektwoche)</td>
-  <td></td>
+  <td>Weiterentwicklung Prototyp</td>
 </tr>
 <tr>
   <td>05.02.2024</td>
   <td>Open Space (Prüfungswoche)</td>
-  <td></td>
+  <td>Weiterentwicklung Prototyp</td>
 </tr>
 <tr>
   <td>12.02.2024</td>
   <td>Open Space</td>
-  <td>P</td>
+  <td>Weiterentwicklung Prototyp</td>
 </tr>
 <tr>
   <td>19.02.2024 </td>
   <td>Open Space</td>
-  <td>Poster Finalisieren</td>
+  <td>Poster Finalisieren und feinschliff Spiel-Prototyp</td>
 </tr>
 <tr>
   <td>26.02.2024 </td>
