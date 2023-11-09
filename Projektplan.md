@@ -2,9 +2,9 @@
 
 <table>
 <tr>
-  <th>Datum</th>
-  <th style="width: 40%;">Termine & Deadlines</th>
-  <th style="width: 40%;">Aufgaben</th>
+  <th style="width: 10%;">Datum</th>
+  <th style="width: 10%;">Termine & Deadlines</th>
+  <th style="width: 10%;">Aufgaben</th>
 </tr>
 <tr>
   <td>23.10.2023</td>
