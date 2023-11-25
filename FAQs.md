@@ -6,6 +6,18 @@ A: Wir entschieden uns für die Landwirtschaft, da an ihr die direkten Umwelt- u
 A: Der Spieler soll durch Identifikationspunkte mit den Kleinbauern eine emotionale Bindung und empathie herstellen und gleichzeitig die Herausforderungen nachvollziehen, die man in dieser Position hat. (Wettbewerbsdruck, direkte und indirekte Umwelt- und Klimaauswirkungen, moralische Ansprüche) Der Spieler soll dazu animiert werden, trotz allen Herausforderungen einen moralisch verantwortungsbewussten Weg einzuschlagen. Eine rein profitorientierte rücksichtslose Spielweise ist zu einem gewissen Grad auch möglich, soll aber zu einem frühzeitigen Ende führen.
 
 
+Inspriration:
+
+Name, Aspekte/Elemente der Inspiration
+-> = (im Übertragenen Sinn für unser Projekt)
+
+* Reigns 
+* * (Entscheidungsmechanik, Storytelling)
+* Frostpunk 
+* * (Survival einer Stadt -> (Überlebenskampf des Betriebs)Aufbausimulation und Moralische Dilemma)
+* This War of Mine 
+* * (Survival game -> (Wirtschaftlicher Überlebenskampf), Moralische Dilemmata -> (Wohlstand auf Kosten anderer/Auf Kosten der Umwelt))
+
 
 
 
