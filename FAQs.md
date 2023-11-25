@@ -8,7 +8,7 @@ A: Der Spieler soll durch Identifikationspunkte mit den Kleinbauern eine emotion
 
 Inspriration:
 
-Name, Aspekte/Elemente der Inspiration
+Name, Aspekte/Elemente der Inspiration <br/>
 -> = (im Übertragenen Sinn für unser Projekt)
 
 * Reigns 
