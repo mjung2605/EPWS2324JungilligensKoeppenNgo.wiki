@@ -6,7 +6,7 @@ A: Wir entschieden uns für die Landwirtschaft, da an ihr die direkten Umwelt- u
 A: Der Spieler soll durch Identifikationspunkte mit den Kleinbauern eine emotionale Bindung und empathie herstellen und gleichzeitig die Herausforderungen nachvollziehen, die man in dieser Position hat. (Wettbewerbsdruck, direkte und indirekte Umwelt- und Klimaauswirkungen, moralische Ansprüche) Der Spieler soll dazu animiert werden, trotz allen Herausforderungen einen moralisch verantwortungsbewussten Weg einzuschlagen. Eine rein profitorientierte rücksichtslose Spielweise ist zu einem gewissen Grad auch möglich, soll aber zu einem frühzeitigen Ende führen.
 
 
-Inspriration:
+**Inspriration**
 
 Name, Aspekte/Elemente der Inspiration <br/>
 -> = (im Übertragenen Sinn für unser Projekt)
