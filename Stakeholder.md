@@ -1,3 +1,6 @@
+Stakeholder nach DIN EN ISO 9241 Teil 210
+
+
 | Stakeholder          | Anrecht                          | Anteil                            | Anspruch                           | Interesse                             |
 |----------------------|----------------------------------|-----------------------------------|------------------------------------|---------------------------------------|
 | Lokale Landwirte     | Nachhaltige Ressourcennutzung     | Beitrag zur örtlichen Wirtschaft  | Faire Preise für Produkte          | Nachhaltige Landwirtschaft           |
