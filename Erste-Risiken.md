@@ -1,11 +1,7 @@
-**Unrealistische Erwartungen**:
-Das Erstellen eines vollständigen Spiels ist oft zeitaufwändig und erfordert eine Menge Arbeit.
-
-**Mangelnde Erfahrung**: Da wir neu in der Spieleentwicklung in Unity sind, kann Mangelnde Erfahrung ein Problem werden und der Anfang kann erstmal schwer und eventuell frustrierend sein. Allerdings gibt es reichlich Tutorials, und verschiedene Quellen, die den Lernprozess erleichtern.
-
-**Zeit- und Ressourcenmanagement**: Die Spieleentwicklung kann viel Zeit in Anspruch nehmen, und es kann schwierig sein, die richtige Balance zwischen was wirklich von unseren Projekt gefordert ist und was wir allgemein noch gerne hinzufügen wollen. Daher sollten wir uns früh klarmachen was genau wir alles schaffen wollen.
-
-**Technische Herausforderungen**: Unity ist eine leistungsstarke Engine, aber sie kann auch technische Herausforderungen mit sich bringen. Probleme mit Performance, Bugs oder Kompatibilität können auftreten und die Entwicklung verzögern. 
-
-**Rechtliche Risiken**: Da wir größtenteils mit öffentlichen Assets arbeiten wollen, müssen wir darauf achten das diese nicht lizensiert sind und umsonst sind. Zur Not kann man auch noch selber Assets erstellen, was allerdings zu viel extra Aufwand führen kann.
- 
+| Projektrisiko            | Beschreibung                                                                                |
+|--------------------------|---------------------------------------------------------------------------------------------|
+| Unrealistische Erwartungen | Das Erstellen eines vollständigen Spiels ist oft zeitaufwändig und erfordert viel Arbeit.  |
+| Mangelnde Erfahrung       | Neueinsteiger in der Spieleentwicklung in Unity könnten anfänglich Schwierigkeiten haben, allerdings gibt es viele Lernressourcen. |
+| Zeit- und Ressourcenmanagement | Die Spieleentwicklung beansprucht viel Zeit, daher ist eine klare Zielsetzung und Planung wichtig. |
+| Technische Herausforderungen | Unity ist leistungsstark, aber Performanceprobleme, Bugs oder Kompatibilitätsfragen können auftreten. |
+| Rechtliche Risiken        | Nutzung öffentlicher Assets erfordert Aufmerksamkeit bezüglich Lizenzen und Urheberrechten. Selbst erstellte Assets können zusätzlichen Aufwand bedeuten. |
