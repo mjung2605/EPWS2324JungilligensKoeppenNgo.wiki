@@ -11,7 +11,7 @@
 
 ## PoC 2: Lineare Zeitmechanik für den Spielablauf
 
-* **Beschreibung**: Implementierung von linearen Zeitmechanik, in der alle Parameter ihre Zustände ändern und Ihre Auswirkungen ausüben (Einkommen, Reifeprozess, Lebenszyklen der Tiere).
+* **Beschreibung**: Implementierung einer linearen Zeitmechanik, in der alle Parameter ihre Zustände ändern und Ihre Auswirkungen ausüben (Einkommen, Reifeprozess, Lebenszyklen der Tiere).
 
 * **Exit-Kriterium**: Die Zeitslots verlaufen zeitlich fortschreitend Ordnungsgemäß nacheinander ab.
 
