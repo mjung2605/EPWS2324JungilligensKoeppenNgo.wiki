@@ -49,7 +49,7 @@
 </table>
 
 
-Wir entscheiden uns für **Unity** da Unity eine flachere Lernkurve bietet und die Sprache auf C# basiert, welche ähnlicher zu Kotlin ist und für uns den Einstieg erleichtert.
+Wir entscheiden uns für **Unity** da Unity eine flachere Lernkurve hat und die Sprache auf C# basiert, welche ähnlicher zu Kotlin ist und für uns den Einstieg erleichtert.
 
 
 
