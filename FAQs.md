@@ -7,7 +7,7 @@
 
 ## Was ist eure Zielgruppe?
 **:** Die Städtische Bevölkerung (77,7% der Bevölkerung in Deutschland) []
-![Alternativer Text](Quellen/statistic_id662560_grad-der-urbanisierung-in-deutschland-bis-2022.png)
+![Urbanisierungsgrad Deutschland 2000 bis 2022 ](/Quellen/statistic_id662560_grad-der-urbanisierung-in-deutschland-bis-2022.png)
 
 
 
