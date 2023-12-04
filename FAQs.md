@@ -11,12 +11,9 @@
 Name, Aspekte/Elemente der Inspiration <br/>
 -> = (im Übertragenen Sinn für unser Projekt)
 
-* Reigns 
-* * (Entscheidungsmechanik, Storytelling)
-* Frostpunk 
-* * (Survival einer Stadt -> (Überlebenskampf des Betriebs)Aufbausimulation und Moralische Dilemma)
-* This War of Mine 
-* * (Survival game -> (Wirtschaftlicher Überlebenskampf), Moralische Dilemmata -> (Wohlstand auf Kosten anderer/Auf Kosten der Umwelt))
+* Reigns (Entscheidungsmechanik, Storytelling)
+* Frostpunk (Survival einer Stadt -> (Überlebenskampf des Betriebs)Aufbausimulation und Moralische Dilemma)
+* This War of Mine (Survival game -> (Wirtschaftlicher Überlebenskampf), Moralische Dilemmata -> (Wohlstand auf Kosten anderer/Auf Kosten der Umwelt))
 
 
 
