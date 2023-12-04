@@ -8,7 +8,7 @@
 ## Was ist eure Zielgruppe?
 **:** Die Städtische Bevölkerung (77,7% der Bevölkerung in Deutschland)
 
-![Urbanisierungsgrad Deutschland 2000 bis 2022 ](/Quellen/statistic_id662560_grad-der-urbanisierung-in-deutschland-bis-2022.png)
+![Urbanisierungsgrad Deutschland 2000 bis 2022 ](https://github.com/mjung2605/EPWS2324JungilligensKoeppenNgo/blob/main/Quellen/statistic_id662560_grad-der-urbanisierung-in-deutschland-bis-2022.png)
 
 ### Warum die Landwirtschaft beim Thema Klimawandel?
 **A:** Wir entschieden uns für die Landwirtschaft, da an ihr die direkten Umwelt- und Klimaauswirkungen erkennbar sind (durch Dürren, Starkregen, Überflutungen, Hitzewellen, alle Dinge, die spürbar für die Bauern sind, die davon Leben).
