@@ -25,4 +25,6 @@ Quellen:
 [1] Soziale Aspekte einer nachhaltigen Landwirtschaft. Memorandum der »Plattform landwirtschaftliche Sozio-Ökonomie« (2022)
 https://kritischer-agrarbericht.de/fileadmin/Daten-KAB/KAB-2022/KAB_2022_91_98_Pirscher_etal.pdf
 
+[2] https://www.umweltbundesamt.de/umweltatlas/umwelt-landwirtschaft/einfuehrung/landwirtschaft-in-deutschland/wie-viele-menschen-arbeiten-in-der-landwirtschaft#:~:text=Insgesamt%20sind%20in%20Deutschland%20knapp,rund%2038%20Prozent%20der%20Erwerbst%C3%A4tigen. [Zugriff 06.12.2023]
+
 
