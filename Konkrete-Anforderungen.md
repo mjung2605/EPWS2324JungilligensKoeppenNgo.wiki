@@ -22,4 +22,4 @@
 | Echtzeit-Anzeige der Entscheidungsfolgen im Backend | ✔️ | | |
 | Automatische Auslösung bestimmter Ereignisse wenn gewisse Bedingungen erfüllt sind | ✔️ | | |
 | Konfrontation des Spielers mit moralischen Konflikten | ✔️ | | |
-| Vermittlung des komplexen Zusammenspiels von Umwelt und Kapitalismus auf Kleinbauern | ✔️ | | |
+| Vermittlung der komplexen Herausforderungen der Landwirtschaft aus der Sicht eines Kleinbauers| ✔️ | | |
