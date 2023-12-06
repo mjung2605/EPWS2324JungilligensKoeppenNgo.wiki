@@ -13,7 +13,7 @@
 ### Anforderungen an das Spiel
 
 | Anforderungen | Muss | Soll | Kann |
-|---------------|------|------|------|
+|:--------------|------|------|------|
 | In Unity Programmieren | ✔️ | | |
 | Entscheidungsstränge mit verschiedenen Ergebnissen | ✔️ | | |
 | Entscheidungen beeinflussen Zustand der Farm und Parameter | ✔️ | | |
