@@ -15,7 +15,9 @@ Die Entscheidungen müssen die Farm und die Parameter beeinflussen.
 Man muss zwischen verschiedenen "Tabs" Switchen können.                                                                                             
 Man muss die Möglichkeit haben rein- und raus zu zoomen um die Farm zu betrachten.                                                                      
 Der Spieler muss eine Kamera haben, die er frei rumbewegen kann.                                                                                                                                                             
-Es muss ein Einstellungsrad geben womit man die Einstellungen anpassen kann.                                                                                 
+Es muss ein Einstellungsrad geben womit man die Einstellungen anpassen kann.
+Die Parameter müssen im backend mit dem interface verknüpft werden damit die Ergebnisse der Entscheidungen in Echtzeit sichtbar sind.           
+Gewisse Ereignisse müssen bei bestimmten Bedingungen ausgelöst werden.                                                                                                                                                                        
 
 
 
