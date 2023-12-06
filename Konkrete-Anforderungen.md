@@ -1,3 +1,10 @@
+### Konzeptionelle Anforderungen
+| Anforderungen | Muss | Soll | Kann |
+|:--------------|------|------|------|
+| Entscheidungsstränge mit verschiedenen Ergebnissen | ✔️ | | |
+| Konfrontation des Spielers mit abwägungen zwischen Moral und Profit | ✔️ | | |
+| Vermittlung der komplexen Herausforderungen der Landwirtschaft aus der Sicht eines Kleinbauers| ✔️ | | |
+
 ### Anforderungen an das GUI
 
 | Anforderungen | Muss | Soll | Kann |
@@ -10,16 +17,16 @@
 | Farbliche Darstellung von Parameterveränderungen |  | | ✔️|
 | Wechsel zwischen verschiedenen Tabs |  | ✔️ | |
 
-### Anforderungen an das Spiel
+### Anforderungen an den Code
 
 | Anforderungen | Muss | Soll | Kann |
 |:--------------|------|------|------|
 | In Unity Programmieren | ✔️ | | |
-| Entscheidungsstränge mit verschiedenen Ergebnissen | ✔️ | | |
 | Entscheidungen beeinflussen Zustand der Farm und Parameter | ✔️ | | |
 | Zoomen zur Betrachtung der Farm | | ✔️ | |
 | Freie Kamerabewegung für den Spieler | | ✔️ | |
-| Echtzeit-Anzeige der Entscheidungsfolgen im Backend | ✔️ | | |
-| Parameter können Ereignisse auslösen | ✔️ | | |
-| Konfrontation des Spielers mit abwägungen zwischen Moral und Profit | ✔️ | | |
-| Vermittlung der komplexen Herausforderungen der Landwirtschaft aus der Sicht eines Kleinbauers| ✔️ | | |
+| Echtzeit-Anzeige der Entscheidungsfolgen/Echtzeitverbindung Frondend/Backend | ✔️ | | |
+| (niedrige/hohe) Parameterwerte können Ereignisse auslösen | ✔️ | | |
+
+
+
