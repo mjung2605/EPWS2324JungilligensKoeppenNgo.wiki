@@ -9,7 +9,7 @@ Rund 2% aller deutschen Erwerbstätigen sind in der Landwirtschaft tätig. Anfan
 ### Wie genau funktioniert euer Spiel und inwiefern setzt es am Problem an?
 **A:** Unser Spiel versetzt den Spieler in die Rolle eines Kleinbauerns. Aufgrund der Komplexität der landwirtschaftlichen Prozesse abstrahieren wir mehrere Wirtschafts- und Umweltfaktoren zu einer überschaubaren Anzahl an Parametern, anhand dessen der Spieler ein oberflächliches Empfinden für nachhaltiges Landwirtschaften entwickeln soll. Der Wettbewerbsdruck, die negativen Klima- und Umweltauswirkungen und moralische Abwägungen fordern den Spieler heraus und sollen einen das Verständnis beim Spieler für diese Problematik fördern.
 
-## Was ist eure Zielgruppe?
+### Was ist eure Zielgruppe?
 **A:** Die Städtische Bevölkerung (77,7% der Bevölkerung in Deutschland)
 
 ![Urbanisierungsgrad Deutschland 2000 bis 2022 ](https://github.com/mjung2605/EPWS2324JungilligensKoeppenNgo/blob/main/Quellen/statistic_id662560_grad-der-urbanisierung-in-deutschland-bis-2022.png)
