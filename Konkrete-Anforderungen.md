@@ -18,8 +18,9 @@ Man muss die Möglichkeit haben rein- und raus zu zoomen um die Farm zu betracht
 Der Spieler muss eine Kamera haben, die er frei rumbewegen kann.                                                                                                                                                             
 Es muss ein Einstellungsrad geben womit man die Einstellungen anpassen kann.
 Die Parameter müssen im backend mit dem interface verknüpft werden damit die Ergebnisse der Entscheidungen in Echtzeit sichtbar sind.           
-Gewisse Ereignisse müssen bei bestimmten Bedingungen automatisch ausgelöst werden.                                                                                                                                                                        
-
+Gewisse Ereignisse müssen bei bestimmten Bedingungen automatisch ausgelöst werden.                                                               
+Der Spieler soll mit moralischen Konflikten konfrontiert werden, bei denen er zwischen umweltfreundlichem Anbau und finanzieller Stabilität abwägen muss.                                                                                                                                                                                                                                                                                              
+Es soll ein differenziertes Verständnis von der Komplexität der Zusammenwirkung von Umweltfreundlichkeit und Kapitalismus auf den Kleinbauern vermittelt werden.                                                                                                                                                 
 
 
 
