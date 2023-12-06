@@ -3,7 +3,7 @@
 **A:** Ein Wachsender Teil der Gesellschaft hat kaum noch was mit der Landwirtschaft zu tun. Immer Menschen leben in Städten und kennen die Realität der Landwirte nicht. Es gibt eine Kluft zwischen dem Verständnis und den Interessen der städtischen Bevölkerung und den Bedürfnissen und Anliegen derjenigen, die in ländlichen Regionen von der Landwirtschaft abhängig sind. [1]
 
 ![Arbeitskräfte in der deutschen Landwirtschaft  ](https://github.com/mjung2605/EPWS2324JungilligensKoeppenNgo/blob/main/Quellen/arbeitskraefte-in-der-landwirtschaft.svg) <br>
-Etwa 2% aller deutschen Erwerbstätigen sind in der Landwirtschaft tätig. Anfang des 20. Jahrhunderts waren es 38%
+Rund 2% aller deutschen Erwerbstätigen sind in der Landwirtschaft tätig. Anfang des 20. Jahrhunderts waren es etwa 38%
 (Quelle [2])
 
 ### Wie genau funktioniert euer Spiel und inwiefern setzt es am Problem an?
