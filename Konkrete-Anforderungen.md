@@ -20,6 +20,6 @@
 | Zoomen zur Betrachtung der Farm | | ✔️ | |
 | Freie Kamerabewegung für den Spieler | | ✔️ | |
 | Echtzeit-Anzeige der Entscheidungsfolgen im Backend | ✔️ | | |
-| Automatische Auslösung bestimmter Ereignisse | ✔️ | | |
+| Automatische Auslösung bestimmter Ereignisse wenn gewisse Bedingungen erfüllt sind | ✔️ | | |
 | Konfrontation des Spielers mit moralischen Konflikten | ✔️ | | |
 | Vermittlung des komplexen Zusammenspiels von Umwelt und Kapitalismus auf Kleinbauern | ✔️ | | |
