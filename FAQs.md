@@ -17,9 +17,9 @@ Rund 2% aller deutschen Erwerbstätigen sind in der Landwirtschaft tätig. Anfan
 ### Warum die Landwirtschaft beim Thema Klimawandel?
 **A:** Wir entschieden uns für die Landwirtschaft, da an ihr die direkten Umwelt- und Klimaauswirkungen erkennbar sind (durch Dürren, Starkregen, Überflutungen, Hitzewellen, alle Dinge, die spürbar für die Bauern sind, die davon Leben).
 
-### Warum Kleinbauer und nicht Großindustrie? Die Industrie ist wesentlich mehr für den Klimawandel verantwortlich.
+### Warum Kleinbauer und nicht Großindustrie?
 
-**A:** Durch das identifizieren mit einem Kleinbauen, die meist Familienbetriebe sind, geben wir der Problematik ein Gesicht, mit dem der Spieler noch besser mitfühlen kann, als beispielweise ein Manager eines Großkonzerns.
+**A:** In der Tat ist die Industrie wesentlich mehr für den Klimawandel verantwortlich als die Kleinbauern. Allerdings wollen wir durch das identifizieren mit einem Kleinbauen, die meist Familienbetriebe sind, der Problematik ein Gesicht geben, mit dem der Spieler noch besser mitfühlen kann.
 
 
 Quellen:
