@@ -22,10 +22,10 @@
 | Anforderungen | Muss | Soll | Kann |
 |:--------------|------|------|------|
 | In Unity Programmieren | ✔️ | | |
-| Entscheidungen beeinflussen Zustand der Farm und Parameter | ✔️ | | |
+| Entscheidungen beeinflussen fortlaufend Zustand der Farm und Parameter | ✔️ | | |
 | Zoomen zur Betrachtung der Farm | | ✔️ | |
 | Freie Kamerabewegung für den Spieler | | ✔️ | |
-| Echtzeit-Anzeige der Entscheidungsfolgen/Echtzeitverbindung Frondend/Backend | ✔️ | | |
+| Echtzeit-Anzeige der Entscheidungsfolgen: Echtzeitverbindung Frondend/Backend | ✔️ | | |
 | (niedrige/hohe) Parameterwerte können Ereignisse auslösen | ✔️ | | |
 
 
