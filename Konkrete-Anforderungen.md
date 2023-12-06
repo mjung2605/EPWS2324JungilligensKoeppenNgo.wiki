@@ -19,7 +19,6 @@
 | Wechsel zwischen verschiedenen Tabs | ✔️ | | |
 | Zoomen zur Betrachtung der Farm | | ✔️ | |
 | Freie Kamerabewegung für den Spieler | | ✔️ | |
-| Einstellungsrad für Anpassungen | ✔️ | | |
 | Echtzeit-Anzeige der Entscheidungsfolgen im Backend | ✔️ | | |
 | Automatische Auslösung bestimmter Ereignisse | ✔️ | | |
 | Konfrontation des Spielers mit moralischen Konflikten | ✔️ | | |
