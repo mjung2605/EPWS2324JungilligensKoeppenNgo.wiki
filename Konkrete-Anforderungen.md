@@ -13,8 +13,9 @@ Das Spiel muss in einem 2.5D Art Style in Unity erstellt werden.
 Es muss Entscheidungsstränge geben die zu verschiedenen Ergebnisse führen.                                                                               
 Die Entscheidungen müssen die Farm und die Parameter beeinflussen.                                                                                 
 Man muss zwischen verschiedenen "Tabs" Switchen können.                                                                                             
-Man muss die Möglichkeit haben rein- und raus zu zoomen um die Farm zu betrachten.                                                                     
-Es muss ein Einstellungsrad geben wo man die Einstellungen anpassen kann.                                                                                 
+Man muss die Möglichkeit haben rein- und raus zu zoomen um die Farm zu betrachten.                                                                      
+Der Spieler muss eine Kamera haben, die er frei rumbewegen kann.                                                                                                                                                             
+Es muss ein Einstellungsrad geben womit man die Einstellungen anpassen kann.                                                                                 
 
 
 
