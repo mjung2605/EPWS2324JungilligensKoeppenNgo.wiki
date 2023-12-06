@@ -17,14 +17,15 @@
 
 * **Fail-Kriterium**: Die fortlaufenden Entscheidungen beeinflussen die Parameter nicht oder fehlerhaft. Beispiel: Der Verkauf einer Maschine führt zu Geldverlust.
 
-* **Fallback**: Überprüfung der programmierten Funktionen für die Berechnung der Parameterwerte (-änderungen) sowie Sicherstellung einer korrekten Kopplung im Code zwischen Parameterwert und UI-Anzeige (Parameter-Icons, Assets)
+* **Fallback**: Überprüfung der programmierten Funktionen für die Berechnung der Parameterwerte (& -änderungen) sowie Sicherstellung einer korrekten Kopplung im Code zwischen Parameterwert und UI-Anzeige (Parameter-Icon-Farbe, Assets)
+
 
 ## PoC 3: persistente Speicherung der Parameterwerte (& evtl. "Farm-States")
 
-* **Beschreibung**: Dem Spieler ist es möglich, mehrere Entscheidungen hintereinander durchzuführen 
+* **Beschreibung**: Dem Spieler ist es möglich, mehrere Entscheidungen hintereinander durchzuführen. Die in vorherigen Entscheidungen geänderten Parameterwerte werden fortlaufend weiter geändert und persistent gespeichert. Dafür wird eine lokale Datenbank (SQLite) genutzt.
 
-* **Exit-Kriterium**: Bei der Auswahl einer Entscheidung werden die Parameter entsprechend der definierten Entscheidungs-Auswirkungen geändert, im Speicher sowie visuell. Der Erfolg der fortlaufenden Entscheidungen zeichnet sich dadurch aus, dass die Werteänderungen fortlaufend gespeichert werden und nicht z.B. bei einer neuen Entscheidung wieder auf den Ausgangswert zurückgesetzt werden.
+* **Exit-Kriterium**: Die Speicherung nach der erfolgreichen Berechnung (PoC 2) erfolgt über eine korrekte Aktualisierung der Werte in der Datenbank Auch das Unterbrechen des Spiels/Programms setzt die Parameter nicht auf Default-Werte zurück. 
 
-* **Fail-Kriterium**: Die Parameteränderungen 
+* **Fail-Kriterium**: Die Parameteränderungen werden gar nicht oder nur flüchtig gespeichert und sind nach Neustart des Programms wieder auf ihre Anfangswerte zurückgesetzt.
 
-* **Fallback**: Untersuchung und Diagnose des Codes für die Fehlerbehebung.
+* **Fallback**: Untersuchung der Verknüpfung zwischen Datenbank und Programmcode. Überprüfung der Richtigkeit der SQL-Befehle. Eventuell Einbinden einer alternativen Datenbank.
