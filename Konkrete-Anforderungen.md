@@ -8,6 +8,7 @@
 | Übersicht über Gesundheit von Tieren und Pflanzen | | |✔️|
 | Jahreszeiten und ihre Auswirkungen auf der Farm sichtbar machen | ✔️ | | |
 | Farbliche Darstellung von Parameterveränderungen |  | | ✔️|
+| Wechsel zwischen verschiedenen Tabs |  | ✔️ | |
 
 ### Anforderungen an das Spiel
 
@@ -16,7 +17,6 @@
 | In Unity Programmieren | ✔️ | | |
 | Entscheidungsstränge mit verschiedenen Ergebnissen | ✔️ | | |
 | Entscheidungen beeinflussen Zustand der Farm und Parameter | ✔️ | | |
-| Wechsel zwischen verschiedenen Tabs | ✔️ | | |
 | Zoomen zur Betrachtung der Farm | | ✔️ | |
 | Freie Kamerabewegung für den Spieler | | ✔️ | |
 | Echtzeit-Anzeige der Entscheidungsfolgen im Backend | ✔️ | | |
