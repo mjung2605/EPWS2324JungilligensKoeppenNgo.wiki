@@ -2,9 +2,9 @@
 
 * **Beschreibung**: Entwicklung eines Prototyps, der die Auswirkungen von Umweltfaktoren wie Dürre, Starkregen und Temperaturschwankungen auf die Felder, Tiere und Pflanzen im Spiel simuliert und visuell veranschaulicht.
 
-* **Exit-Kriterium**: Realistische Darstellung der Umweltauswirkungen entsprechend den definierten Parametern.
+* **Exit-Kriterium**: Realistische Darstellung der Umweltauswirkungen entsprechend den definierten, sich verändernden Parametern.
 
-* **Fail-Kriterium**: Unlogische Darstellung der Umweltwirkungen (Bespws. Verschmutzung des Grundwassers durch zu viel Geld)
+* **Fail-Kriterium**: Unlogische Darstellung der Umweltwirkungen (z.B. Verschmutzung des Grundwassers durch zu viel Geld)
 
 * **Fallback**: Untersuchung und Diagnose des Codes für die Fehlerbehebung.
 
