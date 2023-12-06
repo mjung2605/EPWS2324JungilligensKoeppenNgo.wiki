@@ -21,5 +21,5 @@
 | Freie Kamerabewegung für den Spieler | | ✔️ | |
 | Echtzeit-Anzeige der Entscheidungsfolgen im Backend | ✔️ | | |
 | Parameter können Ereignisse auslösen | ✔️ | | |
-| Konfrontation des Spielers mit moralischen Konflikten | ✔️ | | |
+| Konfrontation des Spielers mit abwägungen zwischen Moral und Profit | ✔️ | | |
 | Vermittlung der komplexen Herausforderungen der Landwirtschaft aus der Sicht eines Kleinbauers| ✔️ | | |
