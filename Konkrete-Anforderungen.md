@@ -5,7 +5,7 @@ Das UI muss 4-5 Parameter haben die, die Wichtigsten Faktoren für einen Landwir
 Es muss ein Wettersystem geben, was grafisch dargestellt wird.                                                                                            
 Man muss die Farm immer sehen können und die veränderungen durch die Zeiten und Entscheidungen sehen können.                                                 
 Das Jahr, die Jahreszeit und die Anzahl der Aktionen pro Season muss angezeigt werden.                                                                        
-Man muss eine Übersicht über die Aktuelle Gesundheit der Tiere und der Pflanzen haben.
+Man muss eine Übersicht über die Aktuelle Gesundheit der Tiere und der Pflanzen haben.                                                                
 Die Jahreszeiten und deren Auswirkungen müssen auf der Farm und nicht nur im Overlay angezeigt werden.                                                                                                                                                   
 
 Anforderungen an das Spiel:                                                                                                                          
