@@ -1,7 +1,7 @@
 ### Anforderungen an das GUI
 
 | Anforderungen | Muss | Soll | Kann |
-|---------------|------|------|------|
+|:--------------|------|------|------|
 | 4-5 Parameter für wichtige Landwirtschaftsfaktoren | ✔️ | | |
 | Sichtbare Veränderungen auf der Farm durch Seasons und Entscheidungen | ✔️ | | |
 | Anzeige von Jahr, Season und Anzahl der Aktionen pro Season | ✔️ | | |
