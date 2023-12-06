@@ -2,11 +2,11 @@ Die konkreten Anforderungen, die aus dem Exposé ermittelt werden können, sind:
 
 Anforderungen an das GUI:
 
-Das UI muss 4-5 Parameter haben die, die Wichtigsten Faktoren für einen Landwirten vereinfacht darstellen.
-Es muss ein Wettersystem geben, was grafisch dargestellt wird.
-Man muss die Farm immer sehen können und die veränderungen durch die Zeiten und Entscheidungen sehen können.
-Das Jahr, die Jahreszeit und die Anzahl der Aktionen pro Season muss angezeigt werden.
-Man muss eine Übersicht über die Aktuelle Gesundheit der Tiere und der Pflanzen haben.
+Das UI muss 4-5 Parameter haben die, die Wichtigsten Faktoren für einen Landwirten vereinfacht darstellen
+Es muss ein Wettersystem geben, was grafisch dargestellt wird
+Man muss die Farm immer sehen können und die veränderungen durch die Zeiten und Entscheidungen sehen können
+Das Jahr, die Jahreszeit und die Anzahl der Aktionen pro Season muss angezeigt werden
+Man muss eine Übersicht über die Aktuelle Gesundheit der Tiere und der Pflanzen haben
 
 Anforderungen an das Spiel:
 
