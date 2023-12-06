@@ -3,6 +3,7 @@
 **A:** Ein Wachsender Teil der Gesellschaft hat kaum noch was mit der Landwirtschaft zu tun. Immer Menschen leben in Städten und kennen die Realität der Landwirte nicht. Es gibt eine Kluft zwischen dem Verständnis und den Interessen der städtischen Bevölkerung und den Bedürfnissen und Anliegen derjenigen, die in ländlichen Regionen von der Landwirtschaft abhängig sind. [1]
 
 ![Arbeitskräfte in der deutschen Landwirtschaft  ](https://github.com/mjung2605/EPWS2324JungilligensKoeppenNgo/blob/main/Quellen/arbeitskraefte-in-der-landwirtschaft.svg)
+Quelle [2]
 
 ### Wie genau funktioniert euer Spiel und inwiefern setzt es am Problem an?
 **A:** Unser Spiel versetzt den Spieler in die Rolle eines Kleinbauerns. Aufgrund der Komplexität der landwirtschaftlichen Prozesse abstrahieren wir mehrere Wirtschafts- und Umweltfaktoren zu einer überschaubaren Anzahl an Parametern, anhand dessen der Spieler ein oberflächliches Empfinden für nachhaltiges Landwirtschaften entwickeln soll. Der Wettbewerbsdruck, die negativen Klima- und Umweltauswirkungen und moralische Abwägungen fordern den Spieler heraus und sollen einen das Verständnis beim Spieler für diese Problematik fördern.
